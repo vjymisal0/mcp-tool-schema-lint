@@ -39,3 +39,7 @@ Provider rules change often; issues and PRs are welcome.
 ## License
 
 MIT
+
+## Support
+
+[Sponsor this project on GitHub](https://github.com/sponsors/vjymisal0).

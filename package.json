@@ -1,6 +1,7 @@
 {
   "name": "mcp-tool-schema-lint",
-  "version": "0.2.0",
+  "version": "0.2.1",
+  "funding": "https://github.com/sponsors/vjymisal0",
   "description": "Lint MCP server tool definitions against the JSON Schema limits of Claude, OpenAI and Gemini before they fail at runtime.",
   "type": "module",
   "main": "./src/index.js",
