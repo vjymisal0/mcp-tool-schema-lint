@@ -1,6 +1,6 @@
 {
   "name": "mcp-tool-schema-lint",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "funding": [
     "https://github.com/sponsors/vjymisal0",
     "https://buymeacoffee.com/vjymisal0"
@@ -43,7 +43,11 @@
     "openai",
     "gemini"
   ],
-  "author": "Vijay",
+  "author": {
+    "name": "Vijay Misal",
+    "email": "misalvijay153@gmail.com",
+    "url": "https://github.com/vjymisal0"
+  },
   "license": "MIT",
   "repository": {
     "type": "git",
