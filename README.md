@@ -1,5 +1,10 @@
 # mcp-tool-schema-lint
 
+[![npm version](https://img.shields.io/npm/v/mcp-tool-schema-lint.svg)](https://www.npmjs.com/package/mcp-tool-schema-lint)
+[![npm downloads](https://img.shields.io/npm/dm/mcp-tool-schema-lint.svg)](https://www.npmjs.com/package/mcp-tool-schema-lint)
+[![CI](https://github.com/vjymisal0/mcp-tool-schema-lint/actions/workflows/ci.yml/badge.svg)](https://github.com/vjymisal0/mcp-tool-schema-lint/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Lint your MCP server's tool definitions against the JSON Schema rules of **Claude**, **OpenAI** and **Gemini**, so a schema that one provider rejects is caught in CI instead of at runtime.
 
 ## CLI
