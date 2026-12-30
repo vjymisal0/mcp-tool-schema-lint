@@ -1,7 +1,7 @@
 export type Provider = 'claude' | 'openai' | 'gemini';
 
 export interface Issue {
-  /** Tool name, or `<unnamed>` when missing. */
+  /** Tool name, or `<unnamed>` when it is missing or not a string. */
   tool: string;
   /** Dotted path to the offending node, e.g. `inputSchema.properties.q`. */
   path: string;
@@ -23,7 +23,7 @@ export interface LintOptions {
   providers?: Provider[];
 }
 
-/** Lint an array of MCP tool definitions. */
+/** Lint an array of MCP tool definitions. Throws if `tools` is not an array or a provider is unknown. */
 export function lintTools(tools: McpTool[], options?: LintOptions): Issue[];
 
 /** Extract tools from a tools/list response, `{ tools: [...] }`, or a bare array. Throws otherwise. */

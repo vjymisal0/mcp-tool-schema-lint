@@ -1,6 +1,6 @@
 {
   "name": "mcp-tool-schema-lint",
-  "version": "0.2.4",
+  "version": "0.3.0",
   "funding": [
     "https://github.com/sponsors/vjymisal0",
     "https://buymeacoffee.com/vjymisal0"
@@ -53,7 +53,7 @@
     "type": "git",
     "url": "git+https://github.com/vjymisal0/mcp-tool-schema-lint.git"
   },
-  "homepage": "https://github.com/vjymisal0/mcp-tool-schema-lint#readme",
+  "homepage": "https://mcp-tool-schema-lint.vijaymisal.tech",
   "bugs": {
     "url": "https://github.com/vjymisal0/mcp-tool-schema-lint/issues"
   }
